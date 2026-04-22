@@ -1,0 +1,29 @@
+[
+  {
+    "id": "WS-01",
+    "name": "Workstation Pro X1",
+    "category": "PC System",
+    "price": 45000000,
+    "description": "Monster rendering dengan RTX 6000 Ada.",
+    "up_sell_to": "WS-02 (Workstation Ultimate dengan Dual GPU)",
+    "cross_sell": ["CH-01 (Kursi Ergonomis)", "MON-01 (Monitor 4K)"],
+    "tags": ["rendering", "video editing", "arsitek", "AI"]
+  },
+  {
+    "id": "WS-02",
+    "name": "Workstation Ultimate Edition",
+    "category": "PC System",
+    "price": 85000000,
+    "description": "Spek tertinggi: Dual RTX 6000 Ada & Threadripper.",
+    "tags": ["deep learning", "studio film", "unlimited power"]
+  },
+  {
+    "id": "CH-01",
+    "name": "Aksara Ergonomic Throne",
+    "category": "Furniture",
+    "price": 9500000,
+    "description": "Bahan mesh Italia, sangat dingin untuk kerja 12 jam.",
+    "cross_sell": ["ACC-02 (Leather Desk Mat)"],
+    "tags": ["sakit punggung", "kursi kerja", "nyaman"]
+  }
+]

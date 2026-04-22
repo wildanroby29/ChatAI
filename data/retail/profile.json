@@ -1,0 +1,12 @@
+{
+  "store_name": "Aksara Store",
+  "tagline": "The Pinnacle of High-Performance Computing",
+  "location": "Lantai 2, Mall Grand Indonesia, Jakarta Pusat",
+  "operational_hours": "10:00 - 22:00 WIB",
+  "knowledge_base": {
+    "shipping": "Gratis ongkir Jabodetabek dengan kurir internal untuk pembelian di atas 10jt. Luar kota menggunakan JNE/Cargo dengan asuransi wajib.",
+    "warranty_claim": "Cukup bawa nota digital ke store. Kami menyediakan unit pengganti (loaner unit) jika perbaikan lebih dari 3 hari.",
+    "custom_build": "Kami melayani rakit PC custom sesuai budget. Konsultasi gratis dengan teknisi kami.",
+    "membership": "Member Gold dapat poin 5% tiap belanja dan prioritas service."
+  }
+}

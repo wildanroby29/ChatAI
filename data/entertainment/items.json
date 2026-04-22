@@ -1,0 +1,29 @@
+[
+  {
+    "area": "Standard VIP Sofa",
+    "location": "Main Floor (Dekat Bar)",
+    "capacity": "6-8 Orang",
+    "min_spend": "Rp 7.000.000",
+    "benefits": "Free 1 Jug of Mixer, Dedicated Server, Best view of the Main Stage."
+  },
+  {
+    "area": "High-Top Table",
+    "location": "Bar Area",
+    "capacity": "2-4 Orang",
+    "min_spend": "Rp 3.000.000",
+    "benefits": "Ideal untuk pasangan atau grup kecil, akses mudah ke dance floor."
+  },
+  {
+    "area": "VVIP Royal Box",
+    "location": "Mezzanine Floor (Lantai 2)",
+    "capacity": "10-15 Orang",
+    "min_spend": "Rp 25.000.000",
+    "benefits": "Private Balcony, Bird-eye view of the DJ, Private Restroom, Dedicated Security."
+  },
+  {
+    "area": "Ultimate Bottle Package",
+    "description": "Paket Premium Spirit & Champagne",
+    "price": "Mulai dari Rp 5.000.000",
+    "options": ["Martell Cordon Bleu", "Macallan 12 YO", "Dom Pérignon"]
+  }
+]
